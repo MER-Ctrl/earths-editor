@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798029105|7934792';
+const CACHE_VERSION = '1798029685|9813253';
 /** @type {string} */
 const CACHE_PREFIX = 'EARTHS-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
